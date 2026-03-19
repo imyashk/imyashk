@@ -65,11 +65,6 @@ a graphical interface, built for drug discovery workflows.
 
 ---
 
-## 📊 GitHub Stats
-
-![Yash's GitHub stats](https://github-readme-stats.vercel.app/api?username=imyashk&show_icons=true&theme=default&hide_border=true)
-
----
 
 *"Data is the new microscope — it just needs the right hands to focus it."*
 <!--
